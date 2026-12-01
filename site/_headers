@@ -1,0 +1,26 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/video/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# La feuille de style et le script sont légers (quelques kilo-octets) et
+# changent à chaque nouvelle version du site. On demande au navigateur de
+# vérifier à chaque visite : si le fichier n'a pas bougé, Netlify répond
+# « inchangé » et rien n'est retéléchargé ; s'il a bougé, la mise à jour est
+# visible immédiatement, y compris sur un téléphone qui avait déjà le site
+# en mémoire. C'était la cause des mises à jour qui « ne passaient pas ».
+/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate

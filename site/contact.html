@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — West Rise Academy</title>
+<meta name="description" content="Réservez une séance de coaching football avec Stella Petrel. Téléphone, WhatsApp ou formulaire, réponse sous 24 à 48 heures.">
+<link rel="canonical" href="https://www.westriseacademy.fr/contact.html">
+<meta property="og:title" content="Contact — West Rise Academy">
+<meta property="og:image" content="img/banniere.jpg">
+<link rel="icon" href="img/favicon.ico">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/graduate-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="preloader"><img src="img/logo.png" alt=""><div class="pl-bar"><span></span></div><div class="pl-num">00</div></div>
+<div id="curtain"></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="progress"></div>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="West Rise Academy"><span>West Rise<br>Academy</span></a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="academie.html">L'académie</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="photos.html">Médias</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="partenaires.html">Partenaires</a>
+    </nav>
+    <a class="btn header__cta" href="contact.html">Réserver une séance</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<nav class="menu">
+  <a href="index.html">Accueil</a><a href="academie.html">L'académie</a><a href="tarifs.html">Tarifs</a><a href="photos.html">Médias</a><a href="boutique.html">Boutique</a><a href="partenaires.html">Partenaires</a>
+  <a class="btn" href="contact.html">Réserver une séance</a>
+</nav>
+
+<main id="main">
+
+<section class="pagehead">
+  <img src="img/banniere.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Accueil</a> › Contact</p>
+    <h1 class="reveal-text">Contact</h1>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="contact-cards" data-stagger>
+      <a class="contact-card" href="tel:+33670521354" data-reveal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.6 3.5h3l1.5 4-2 1.4a11 11 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5z"/></svg>
+        <b>Appeler</b>
+        <span>06 70 52 13 54</span>
+        <small>Le plus rapide</small>
+      </a>
+      <a class="contact-card" href="https://wa.me/33670521354" target="_blank" rel="noopener" data-reveal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.6A8.6 8.6 0 0 1 8.3 19.4L3.5 20.5l1.1-4.8A8.6 8.6 0 1 1 21 11.6z"/><path d="M8.8 8.4c-.3.8 0 1.8.7 2.8a9 9 0 0 0 3.4 3c1 .5 2 .6 2.6.2"/></svg>
+        <b>WhatsApp</b>
+        <span>Écrire un message</span>
+        <small>Réponse rapide</small>
+      </a>
+      <a class="contact-card" href="mailto:wra_coaching@proton.me" data-reveal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.8" y="5" width="18.4" height="14" rx="2.2"/><path d="M3.4 6.4 12 12.8l8.6-6.4"/></svg>
+        <b>E-mail</b>
+        <span>wra_coaching@proton.me</span>
+        <small>Sous 24 à 48 h</small>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="split split--form">
+      <div data-reveal>
+        <span class="eyebrow">Demande de séance</span>
+        <h2 class="reveal-text" style="margin:18px 0 26px">Parlons de tes objectifs</h2>
+
+        <!-- Formulaire Netlify. Après le premier déploiement, pense à activer la
+             notification par e-mail dans Netlify : Site settings › Forms ›
+             Form notifications. Sans ça, les messages restent dans le tableau
+             de bord et personne ne les voit. -->
+        <form class="form" name="contact" method="POST" data-netlify="true"
+              netlify-honeypot="bot-field" action="/merci.html">
+          <p class="hp"><label>Ne pas remplir <input name="bot-field"></label></p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="nom">Nom et prénom *</label>
+              <input id="nom" name="nom" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="tel">Téléphone *</label>
+              <input id="tel" name="telephone" type="tel" required autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="email">E-mail *</label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="age">Âge de la joueuse</label>
+              <input id="age" name="age" type="number" min="10" max="99">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="formule">Formule souhaitée</label>
+            <select id="formule" name="formule">
+              <option>Séance à l'unité</option>
+              <option>Abonnement mensuel</option>
+              <option>Formule Performance</option>
+              <option>Pack Duo</option>
+              <option>Pack Groupe</option>
+              <option selected>Je ne sais pas encore</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Ton niveau actuel, ton poste, tes objectifs, tes disponibilités…"></textarea>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" name="consentement" required>
+            <span>J'accepte que mes données soient utilisées pour répondre à ma demande.
+              Voir la <a href="confidentialite.html">politique de confidentialité</a>.</span>
+          </label>
+
+          <button class="btn btn--full" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+
+      <div class="grid" style="gap:18px" data-reveal="right">
+        <article class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>Zone d'intervention</h3>
+          <!-- À CONFIRMER : le compte Instagram indique Lyon, l'adresse légale
+               déclarée est à Paris. À trancher avant mise en ligne. -->
+          <p class="muted">Séances sur terrain dans la région lyonnaise. Le lieu exact est communiqué à la réservation.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+          <h3>Délai de réponse</h3>
+          <p class="muted">Toute demande reçoit une réponse sous 24 à 48 heures.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/></svg></div>
+          <h3>Suivez-nous</h3>
+          <p class="muted">L'ambiance des séances, jour après jour, sur Instagram et TikTok.</p>
+          <div class="socials">
+        <a href="https://www.instagram.com/w.r.academy" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.tiktok.com/@w.r.academy" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.6v11.2a2.6 2.6 0 1 1-2.6-2.6c.2 0 .4 0 .6.1V9a5.3 5.3 0 1 0 4.6 5.2V8.3a5.7 5.7 0 0 0 3.4 1.1V6.8a3.4 3.4 0 0 1-3.4-3.4z"/></svg></a>
+      </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="img/logo.png" alt="West Rise Academy">
+      <em>« Transforme tes efforts en succès. »</em>
+      <h4 style="margin-top:26px">Suivez-nous</h4>
+      <div class="socials socials--xl">
+        <a href="https://www.instagram.com/w.r.academy" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.tiktok.com/@w.r.academy" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.6v11.2a2.6 2.6 0 1 1-2.6-2.6c.2 0 .4 0 .6.1V9a5.3 5.3 0 1 0 4.6 5.2V8.3a5.7 5.7 0 0 0 3.4 1.1V6.8a3.4 3.4 0 0 1-3.4-3.4z"/></svg></a>
+      </div>
+      <span class="social-handle">@w.r.academy</span>
+    </div>
+    <div><h4>Contact</h4><ul>
+      <li><a href="tel:+33670521354">06 70 52 13 54</a></li>
+      <li><a href="mailto:wra_coaching@proton.me">wra_coaching@proton.me</a></li>
+      <li class="muted">231 rue Saint-Honoré<br>75001 Paris</li>
+    </ul></div>
+    <div><h4>Informations</h4><ul>
+      <li><a href="tarifs.html">Tarifs</a></li>
+      <li><a href="boutique.html">Boutique</a></li>
+      <li><a href="contact.html">Nous contacter</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+    </ul></div>
+  </div>
+  <div class="footer__bottom">© <span data-year>2026</span> West Rise Academy — Tous droits réservés</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

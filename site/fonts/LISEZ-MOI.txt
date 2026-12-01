@@ -1,0 +1,12 @@
+POLICE FRESHMAN
+===============
+
+Dépose ici le fichier de la police, converti au format web :
+
+    freshman.woff2   (et si possible freshman.woff)
+
+Conversion : https://transfonter.org (dépose le .ttf ou .otf, coche WOFF2).
+
+Tant que ce fichier est absent, le site utilise automatiquement « Graduate »
+(Google Fonts), visuellement très proche. Aucune modification du code n'est
+nécessaire : dès que freshman.woff2 est présent, il est utilisé.
