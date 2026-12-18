@@ -826,9 +826,9 @@ p.center, .mini.center { margin-inline: auto; }
   z-index: 0;
 }
 
-/* Variante centrée : le filet doré entoure la photo à égale distance
-   (10 px) sur les 4 côtés. Portrait de Stella (accueil et académie). */
-.frame--net::after { inset: -10px; border-radius: calc(var(--r-m) + 6px); }
+/* Variante collée : le filet doré est posé sur le bord de la photo,
+   sans écart. Portrait de Stella (accueil et académie). */
+.frame--net::after { inset: 0; z-index: 2; pointer-events: none; }
 
 /* --- 17. Citation pleine largeur ---------------------------------------- */
 .quote {
