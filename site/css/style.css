@@ -826,9 +826,9 @@ p.center, .mini.center { margin-inline: auto; }
   z-index: 0;
 }
 
-/* Variante sans décalage : le filet doré épouse exactement la photo.
-   Utilisée pour le portrait de la fondatrice sur l'accueil. */
-.frame--net::after { inset: 0; }
+/* Variante centrée : le filet doré entoure la photo à égale distance
+   (10 px) sur les 4 côtés. Portrait de Stella (accueil et académie). */
+.frame--net::after { inset: -10px; border-radius: calc(var(--r-m) + 6px); }
 
 /* --- 17. Citation pleine largeur ---------------------------------------- */
 .quote {
